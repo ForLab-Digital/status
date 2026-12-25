@@ -1,7 +1,7 @@
 url: https://geo.forlab.io/health
-status: down
-code: 522
-responseTime: 19321
-lastUpdated: 2026-12-25T03:02:00.348Z
+status: up
+code: 200
+responseTime: 170
+lastUpdated: 2026-12-25T03:02:30.388Z
 startTime: 2026-11-21T21:24:29.446Z
 generator: Upptime <https://github.com/upptime/upptime>
