@@ -12,8 +12,8 @@
     "uptimeYear": "100.00%",
     "time": 431,
     "timeDay": 460,
-    "timeWeek": 384,
-    "timeMonth": 428,
+    "timeWeek": 385,
+    "timeMonth": 429,
     "timeYear": 431,
     "dailyMinutesDown": {}
   },
@@ -22,17 +22,19 @@
     "url": "https://geo.forlab.io/health",
     "icon": "https://icons.duckduckgo.com/ip3/geo.forlab.io.ico",
     "slug": "geo-api-nearby-origin",
-    "status": "up",
+    "status": "down",
     "uptime": "100.00%",
-    "uptimeDay": "100.00%",
+    "uptimeDay": "99.99%",
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
     "uptimeYear": "100.00%",
     "time": 608,
     "timeDay": 453,
-    "timeWeek": 492,
-    "timeMonth": 600,
+    "timeWeek": 494,
+    "timeMonth": 601,
     "timeYear": 608,
-    "dailyMinutesDown": {}
+    "dailyMinutesDown": {
+      "2027-01-01": 0
+    }
   }
 ]
