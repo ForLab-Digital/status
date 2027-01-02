@@ -10,11 +10,11 @@
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
     "uptimeYear": "100.00%",
-    "time": 431,
-    "timeDay": 460,
-    "timeWeek": 385,
-    "timeMonth": 429,
-    "timeYear": 431,
+    "time": 432,
+    "timeDay": 553,
+    "timeWeek": 389,
+    "timeMonth": 427,
+    "timeYear": 432,
     "dailyMinutesDown": {}
   },
   {
@@ -23,18 +23,19 @@
     "icon": "https://icons.duckduckgo.com/ip3/geo.forlab.io.ico",
     "slug": "geo-api-nearby-origin",
     "status": "down",
-    "uptime": "100.00%",
-    "uptimeDay": "99.99%",
-    "uptimeWeek": "100.00%",
-    "uptimeMonth": "100.00%",
-    "uptimeYear": "100.00%",
+    "uptime": "98.76%",
+    "uptimeDay": "48.99%",
+    "uptimeWeek": "92.71%",
+    "uptimeMonth": "98.32%",
+    "uptimeYear": "98.76%",
     "time": 608,
-    "timeDay": 453,
-    "timeWeek": 494,
-    "timeMonth": 601,
+    "timeDay": 0,
+    "timeWeek": 492,
+    "timeMonth": 599,
     "timeYear": 608,
     "dailyMinutesDown": {
-      "2027-01-01": 0
+      "2027-01-02": 248,
+      "2027-01-01": 486
     }
   }
 ]
